@@ -1,0 +1,8 @@
+escena,titulo,inicio_s,fin_s,duracion_s,lineas_subtitulo,imagen_sugerida
+1,Gancho,0,35,35,7,"Mapa antiguo de Tenochtitlan / catedral bajo el agua, fondo oscuro"
+2,Una ciudad construida sobre un lago,35,120,85,11,"Mapa del lago de Texcoco, calzadas y canales; grabado colonial de Tenochtitlan"
+3,El plan para sacarle el agua a la ciudad,120,225,105,13,Grabado de obra de canal / ingeniero con planos; mapa de Huehuetoca
+4,La tormenta,225,345,120,11,"Grabado colonial de inundación, calles convertidas en ríos, canoas"
+5,Cinco años bajo el agua,345,480,135,13,"Ciudad anegada, canoas entre edificios; Centro Histórico actual para contraste"
+6,Lo que quedó,480,555,75,10,Drenaje y calles actuales del Centro Histórico; foto de inundación moderna
+7,Cierre + pregunta,555,600,45,8,Miniatura del video: 5 AÑOS BAJO EL AGUA sobre mapa antiguo

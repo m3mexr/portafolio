@@ -1,0 +1,17 @@
+[
+  {
+    "asunto": "Reservar mesa",
+    "cuerpo": "Quiero reservar para 12 personas mañana",
+    "clasificacion": "URGENTE"
+  },
+  {
+    "asunto": "Pan dulce",
+    "cuerpo": "¿Tienen pan dulce hoy?",
+    "clasificacion": "NORMAL"
+  },
+  {
+    "asunto": "Oferta",
+    "cuerpo": "GANA DINERO FÁCIL CLICK AQUÍ",
+    "clasificacion": "SPAM"
+  }
+]
