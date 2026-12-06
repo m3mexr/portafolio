@@ -1,0 +1,292 @@
+1
+00:00:00,000 --> 00:00:00,117
+Imagina que mañana abres la ventana y tu
+
+2
+00:00:00,117 --> 00:00:00,233
+ciudad ya no está. No hay calles. No hay
+
+3
+00:00:00,233 --> 00:00:00,350
+casas. Solo agua, hasta donde alcanza la
+
+4
+00:00:00,350 --> 00:00:00,467
+vista. Y no es por un día. Ni por una
+
+5
+00:00:00,467 --> 00:00:00,583
+semana. En 1629, la Ciudad de México se
+
+6
+00:00:00,583 --> 00:00:00,700
+inundó por completo… y permaneció bajo el
+
+7
+00:00:00,700 --> 00:00:00,817
+agua durante cinco años.
+
+8
+00:00:00,817 --> 00:00:00,997
+Para entender el desastre, hay que
+
+9
+00:00:00,997 --> 00:00:01,177
+entender dónde estaba la ciudad. Cuando
+
+10
+00:00:01,177 --> 00:00:01,358
+los mexicas fundaron Tenochtitlan, en el
+
+11
+00:00:01,358 --> 00:00:01,538
+siglo XIV, lo hicieron en medio del lago
+
+12
+00:00:01,538 --> 00:00:01,718
+de Texcoco: una isla conectada por
+
+13
+00:00:01,718 --> 00:00:01,898
+calzadas y canales. Era una ventaja
+
+14
+00:00:01,898 --> 00:00:02,079
+militar y comercial… y un riesgo
+
+15
+00:00:02,079 --> 00:00:02,259
+permanente. Con el tiempo, sobre esas
+
+16
+00:00:02,259 --> 00:00:02,439
+ruinas se construyó la Ciudad de México
+
+17
+00:00:02,439 --> 00:00:02,620
+virreinal. Pero el lago seguía ahí, debajo
+
+18
+00:00:02,620 --> 00:00:02,800
+de todo.
+
+19
+00:00:02,800 --> 00:00:02,988
+En 1607 se le encargó al ingeniero Enrico
+
+20
+00:00:02,988 --> 00:00:03,177
+Martínez un proyecto ambicioso: el canal
+
+21
+00:00:03,177 --> 00:00:03,365
+de Huehuetoca, para drenar el agua de la
+
+22
+00:00:03,365 --> 00:00:03,554
+cuenca y proteger a la capital. Era la
+
+23
+00:00:03,554 --> 00:00:03,742
+gran obra de ingeniería de la época. Pero
+
+24
+00:00:03,742 --> 00:00:03,931
+una obra así no se termina en un año, y
+
+25
+00:00:03,931 --> 00:00:04,119
+mientras tanto la ciudad seguía expuesta.
+
+26
+00:00:04,119 --> 00:00:04,308
+Y aquí viene el detalle que cambió todo:
+
+27
+00:00:04,308 --> 00:00:04,496
+en septiembre de 1629, mientras se hacían
+
+28
+00:00:04,496 --> 00:00:04,685
+reparaciones en el canal, Martínez decidió
+
+29
+00:00:04,685 --> 00:00:04,873
+bloquear su entrada. Era una decisión
+
+30
+00:00:04,873 --> 00:00:05,062
+técnica, pensada para proteger la obra.
+
+31
+00:00:05,062 --> 00:00:05,250
+Nadie imaginó lo que venía del cielo.
+
+32
+00:00:05,250 --> 00:00:05,505
+Entre el 20 y el 21 de septiembre de 1629
+
+33
+00:00:05,505 --> 00:00:05,759
+cayó sobre la capital una tromba de agua.
+
+34
+00:00:05,759 --> 00:00:06,014
+Las crónicas hablan de lluvia continua
+
+35
+00:00:06,014 --> 00:00:06,268
+durante más de un día y medio. El agua
+
+36
+00:00:06,268 --> 00:00:06,523
+bajó imparable desde los montes hacia la
+
+37
+00:00:06,523 --> 00:00:06,777
+ciudad, y con el canal bloqueado no tenía
+
+38
+00:00:06,777 --> 00:00:07,032
+por dónde salir. El nivel superó los dos
+
+39
+00:00:07,032 --> 00:00:07,286
+metros. Las calles se convirtieron en
+
+40
+00:00:07,286 --> 00:00:07,541
+ríos, el agua entró a las casas, y la
+
+41
+00:00:07,541 --> 00:00:07,795
+gente tuvo que refugiarse en los pisos
+
+42
+00:00:07,795 --> 00:00:08,050
+altos o huir en canoas.
+
+43
+00:00:08,050 --> 00:00:08,292
+Lo peor no fue la tormenta. Fue que el
+
+44
+00:00:08,292 --> 00:00:08,535
+agua no se fue. La ciudad permaneció
+
+45
+00:00:08,535 --> 00:00:08,777
+inundada durante cinco años, de 1629 a
+
+46
+00:00:08,777 --> 00:00:09,019
+1634, hasta que una sequía ayudó a bajar
+
+47
+00:00:09,019 --> 00:00:09,262
+el nivel. De las unas 20.000 familias que
+
+48
+00:00:09,262 --> 00:00:09,504
+vivían en la ciudad, según los registros
+
+49
+00:00:09,504 --> 00:00:09,746
+citados por la prensa que recopila estas
+
+50
+00:00:09,746 --> 00:00:09,988
+crónicas, solo unas 400 permanecieron. Se
+
+51
+00:00:09,988 --> 00:00:10,231
+estima que unas 30.000 personas murieron
+
+52
+00:00:10,231 --> 00:00:10,473
+en total. Hubo quienes propusieron
+
+53
+00:00:10,473 --> 00:00:10,715
+trasladar la capital a otro lugar. Al
+
+54
+00:00:10,715 --> 00:00:10,958
+final se decidió reconstruirla donde
+
+55
+00:00:10,958 --> 00:00:11,200
+estaba.
+
+56
+00:00:11,200 --> 00:00:11,375
+La inundación dejó una lección que la
+
+57
+00:00:11,375 --> 00:00:11,550
+ciudad tardó siglos en aprender: no se
+
+58
+00:00:11,550 --> 00:00:11,725
+puede construir una metrópoli sobre un
+
+59
+00:00:11,725 --> 00:00:11,900
+lago sin pagar el precio. Los drenajes,
+
+60
+00:00:11,900 --> 00:00:12,075
+los canales y los hundimientos que todavía
+
+61
+00:00:12,075 --> 00:00:12,250
+hoy afectan a la Ciudad de México tienen
+
+62
+00:00:12,250 --> 00:00:12,425
+una raíz en esta historia. Cada vez que
+
+63
+00:00:12,425 --> 00:00:12,600
+una calle se inunda en temporada de
+
+64
+00:00:12,600 --> 00:00:12,775
+lluvias, estamos viendo, en miniatura, el
+
+65
+00:00:12,775 --> 00:00:12,950
+mismo problema de 1629.
+
+66
+00:00:12,950 --> 00:00:13,081
+¿Te imaginas vivir en una ciudad donde el
+
+67
+00:00:13,081 --> 00:00:13,212
+agua tarda cinco años en irse? ¿Crees que
+
+68
+00:00:13,212 --> 00:00:13,344
+debieron abandonar la capital y fundarla
+
+69
+00:00:13,344 --> 00:00:13,475
+en otro lugar? Cuéntamelo en los
+
+70
+00:00:13,475 --> 00:00:13,606
+comentarios. Si quieres más historias
+
+71
+00:00:13,606 --> 00:00:13,738
+reales que casi nadie cuenta, suscríbete,
+
+72
+00:00:13,738 --> 00:00:13,869
+porque la próxima semana abrimos otro
+
+73
+00:00:13,869 --> 00:00:14,000
+archivo. Nos vemos en el siguiente video.
+
