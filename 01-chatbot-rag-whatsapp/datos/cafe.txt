@@ -1,0 +1,23 @@
+Café La Esquina — datos de ejemplo para demo (datos ficticios)
+
+Menú:
+- espresso $45
+- americano $50
+- capuchino $65
+- latte $70
+- té $40
+- pan dulce $35
+- sandwich $95
+- ensalada $110
+
+Horarios:
+- lun–vie 8:00–20:00
+- sáb 9:00–18:00
+- dom 9:00–15:00
+
+Preguntas frecuentes:
+- ¿Aceptan tarjeta? Sí, débito y crédito.
+- ¿WiFi? Sí, gratis.
+- ¿Mascotas? Solo en terraza.
+- ¿Pedidos para llevar? Sí, por WhatsApp.
+- ¿Eventos? Sí, reservación para grupos de 10+ con 48 h de anticipación.
