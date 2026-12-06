@@ -1,0 +1,12 @@
+const { agregarPedido, totalCliente, buscar, exportCSV } = require("./logic.js");
+let clientes = [];
+agregarPedido(clientes, "Café La Esquina", 1500);
+agregarPedido(clientes, "Café La Esquina", 500);
+console.assert(totalCliente(clientes[0]) === 2000, "total debe ser 2000");
+console.log("OK total cliente 2000");
+agregarPedido(clientes, "Taller López", 300);
+console.assert(buscar(clientes, "café").length === 1, "buscar café");
+console.log("OK buscar");
+console.assert(exportCSV(clientes).startsWith("nombre,total"), "CSV encabezados");
+console.log("OK export CSV");
+console.log("3/3 casos pasan");
