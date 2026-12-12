@@ -1,0 +1,54 @@
+{
+  "name": "Formulario a Sheets (migrado de Zapier)",
+  "nodes": [
+    {
+      "id": "1",
+      "name": "Webhook",
+      "type": "n8n-nodes-base.webhook",
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "2",
+      "name": "Code calculo",
+      "type": "n8n-nodes-base.code",
+      "position": [
+        200,
+        0
+      ]
+    },
+    {
+      "id": "3",
+      "name": "Google Sheets",
+      "type": "n8n-nodes-base.googleSheets",
+      "position": [
+        400,
+        0
+      ]
+    },
+    {
+      "id": "4",
+      "name": "Email confirmacion",
+      "type": "n8n-nodes-base.emailSend",
+      "position": [
+        600,
+        0
+      ]
+    }
+  ],
+  "connections": {
+    "Webhook": {
+      "main": [
+        [
+          {
+            "node": "Code calculo",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  }
+}

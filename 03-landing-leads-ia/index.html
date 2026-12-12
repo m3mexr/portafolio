@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Café La Esquina — Demo 3 (datos ficticios)</title>
+<style>
+  body{font-family:system-ui,Arial,sans-serif;margin:0;background:#faf6ef;color:#2b2118}
+  header{background:#5b3a1e;color:#fff;padding:48px 20px;text-align:center}
+  header h1{margin:0 0 8px;font-size:2.2rem}
+  main{max-width:760px;margin:0 auto;padding:24px 16px 48px}
+  section{background:#fff;border:1px solid #e5d9c8;border-radius:12px;padding:20px;margin:16px 0}
+  label{display:block;font-weight:600;margin:12px 0 4px}
+  input,select,textarea{width:100%;box-sizing:border-box;padding:10px;border:1px solid #cbb89f;border-radius:8px;font-size:1rem}
+  button{background:#5b3a1e;color:#fff;border:0;padding:12px 20px;border-radius:8px;font-size:1rem;cursor:pointer;margin-top:14px}
+  .tag{display:inline-block;padding:2px 10px;border-radius:999px;font-weight:700;font-size:.85rem}
+  .URGENTE{background:#f8d7da;color:#842029}.NORMAL{background:#d1e7dd;color:#0f5132}.SPAM{background:#e2e3e5;color:#41464b}
+  ul{line-height:1.7}
+</style>
+</head>
+<body>
+<header>
+  <h1>Café La Esquina</h1>
+  <p>Café de barrio — demo de portafolio con datos ficticios</p>
+</header>
+<main>
+  <section>
+    <h2>Menú destacado</h2>
+    <ul>
+      <li>Espresso $45 · Americano $50 · Capuchino $65 · Latte $70 · Té $40</li>
+      <li>Pan dulce $35 · Sandwich $95 · Ensalada $110</li>
+    </ul>
+    <h2>Horarios</h2>
+    <ul>
+      <li>Lun–vie 8:00–20:00 · Sáb 9:00–18:00 · Dom 9:00–15:00</li>
+      <li>Reservación para grupos de 10+ con 48 h de anticipación</li>
+    </ul>
+  </section>
+  <section>
+    <h2>Reservar / Pedir / Preguntar</h2>
+    <form id="lead-form">
+      <label>Nombre <input id="nombre" required></label>
+      <label>Teléfono <input id="telefono" required></label>
+      <label>Tipo de solicitud
+        <select id="tipo">
+          <option>reservación</option><option>pedido</option><option>evento</option><option>pregunta</option>
+        </select>
+      </label>
+      <label>Mensaje <textarea id="mensaje" rows="3" required></textarea></label>
+      <button type="submit">Enviar</button>
+    </form>
+    <p id="resultado"></p>
+    <h3>Leads recibidos (simulación de Sheets)</h3>
+    <div id="leads"></div>
+  </section>
+</main>
+<script src="clasificador.js"></script>
+<script>
+  var leads = [];
+  document.getElementById("lead-form").addEventListener("submit", function (e) {
+    e.preventDefault();
+    var tipo = document.getElementById("tipo").value;
+    var mensaje = document.getElementById("mensaje").value;
+    var nombre = document.getElementById("nombre").value;
+    var tel = document.getElementById("telefono").value;
+    var clasif = clasificarLead(tipo, mensaje);
+    leads.push({ nombre: nombre, telefono: tel, tipo: tipo, mensaje: mensaje, clasificacion: clasif });
+    document.getElementById("resultado").innerHTML =
+      'Recibido. Clasificación: <span class="tag ' + clasif + '">' + clasif + '</span>' +
+      (clasif === "SPAM" ? " (no se guarda como lead válido en producción; aquí se muestra para la demo)" : "");
+    document.getElementById("leads").innerHTML = leads.map(function (l) {
+      return '<p><span class="tag ' + l.clasificacion + '">' + l.clasificacion + '</span> ' +
+        l.nombre + " · " + l.tipo + " · " + l.mensaje + "</p>";
+    }).join("");
+    e.target.reset();
+  });
+</script>
+</body>
+</html>
